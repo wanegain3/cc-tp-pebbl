@@ -1,9 +1,8 @@
-# IX - Hooks Claude Code
+# VIII - Hooks Claude Code
 
 Modification de ./.claude/settings.json avec une section hooks.
-ici, ils sont désactivés avec "disableAllHooks": true,
 
-## 9.1 - Prompt de hook pour bloquer les demandes trop larges
+## 8.1 - Prompt de hook pour bloquer les demandes trop larges
 
 ```text
 Analyse le JSON recu dans $ARGUMENTS. Cherche le texte exact du prompt utilisateur.
@@ -15,19 +14,19 @@ Pour tous les autres prompts, reponds uniquement {"ok": true}.
 Ne retourne aucun texte hors JSON.
 ```
 
-## 9.2 - Prompt de test du hook HTML
+## 8.2 - Prompt de test du hook HTML
 
 ```text
 Ajoute un commentaire tres leger dans index.html pour tester mon hook.
 ```
 
-## 9.3 - Prompt bloque par le hook UserPromptSubmit
+## 8.3 - Prompt bloque par le hook UserPromptSubmit
 
 ```text
 Supprime les commentaires html.
 ```
 
-## 9.4 - Prompt autorise par le hook UserPromptSubmit
+## 8.4 - Prompt autorise par le hook UserPromptSubmit
 
 ```text
 Supprime les commentaires de waitinglist.html.

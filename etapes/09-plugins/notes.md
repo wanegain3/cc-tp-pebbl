@@ -1,9 +1,9 @@
-# VIII - Plugins
+# IX - Plugins
 
 Le chapitre presente surtout des commandes et manipulations d'installation de plugins.
 Ils sont installés au niveau utilisateur, mais ./.claude/settings.json a aussi été modifié.
 
-## 8.1 - Test de poneytail
+## 9.1 - Test de ponytail
 
 Ajout : 
 ```text 
@@ -25,7 +25,7 @@ Ponytail review :
 /ponytail-review
 ```
 
-## 8.2 - Marketplace interne
+## 9.2 - Marketplace interne
 
 Ajout de la marketplace interne : 
 ```text 

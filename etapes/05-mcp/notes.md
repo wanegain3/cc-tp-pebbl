@@ -64,7 +64,7 @@ Prompt :
 ```text
 Explore uniquement le répertoire courant pour identifier les fichiers et dossiers présents.
 Ne parcours pas les dépôts parents, frères ou externes.
-Utilise Context7 uniquement pour consulter uniquement la documentation actuelle nécessaire afin de créer un
+Utilise Context7 uniquement pour consulter la documentation actuelle nécessaire afin de créer un
 fichier .excalidraw valide.
 Crée docs/structure-projet.excalidraw avec un schéma simple qui regroupe les éléments du répertoire courant en
 grandes catégories cohérentes.
