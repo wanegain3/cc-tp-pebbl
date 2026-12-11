@@ -1,6 +1,6 @@
 ---
 description: Teste le responsive design d'une ou plusieurs pages HTML via Playwright. Vérifie les débordements horizontaux, la lisibilité, la navigation et les éléments interactifs à 320px, 375px, 768px et 1440px.
-argument-hint: [fichier-html] [--fix]
+argument-hint: "[fichier-html] [--fix]"
 disable-model-invocation: false
 user-invocable: true
 ---
